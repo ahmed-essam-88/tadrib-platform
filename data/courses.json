@@ -1,0 +1,368 @@
+[
+  {
+    "slug": "email-at-work",
+    "category": "business",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Email that gets answered",
+      "desc": "Shorter messages, clearer asks, fewer follow-ups.",
+      "long": "Shorter messages, clearer asks, fewer follow-ups."
+    },
+    "ar": {
+      "title": "إيميلات بتترد عليها",
+      "desc": "رسايل أقصر وطلب أوضح ومتابعات أقل.",
+      "long": "رسايل أقصر وطلب أوضح ومتابعات أقل."
+    },
+    "lessons": [
+      {
+        "slug": "subject",
+        "minutes": 9,
+        "en": {
+          "title": "The subject line does the work",
+          "body": "Say the ask in the subject: approve the Cairo invoice by Thursday beats invoice. The reader decides in two seconds whether to open it."
+        },
+        "ar": {
+          "title": "سطر الموضوع هو الشغل",
+          "body": "قول الطلب في الموضوع: موافقة على فاتورة القاهرة قبل الخميس أحسن من فاتورة. القارئ بيقرر في ثانيتين."
+        }
+      },
+      {
+        "slug": "one-ask",
+        "minutes": 11,
+        "en": {
+          "title": "One message, one ask",
+          "body": "Two asks in one email get one answer. Put the most important ask first, give context in two lines, and say what happens next."
+        },
+        "ar": {
+          "title": "رسالة واحدة وطلب واحد",
+          "body": "طلبين في إيميل واحد بياخدوا رد واحد. حط أهم طلب الأول، وادي السياق في سطرين، وقول هيحصل إيه بعد كده."
+        }
+      },
+      {
+        "slug": "follow",
+        "minutes": 8,
+        "en": {
+          "title": "Following up without nagging",
+          "body": "Wait a working day, reply in the same thread, add something useful, and name a date. Bumping this adds nothing."
+        },
+        "ar": {
+          "title": "متابعة من غير زن",
+          "body": "استنى يوم شغل، رد في نفس المحادثة، زوّد حاجة مفيدة، وحدد تاريخ."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "excel-pivot",
+    "category": "data",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Pivot tables in an afternoon",
+      "desc": "Turn a flat table into answers without formulas.",
+      "long": "Turn a flat table into answers without formulas."
+    },
+    "ar": {
+      "title": "الجداول المحورية في يوم",
+      "desc": "حوّل جدول مسطح لإجابات بدون معادلات.",
+      "long": "حوّل جدول مسطح لإجابات بدون معادلات."
+    },
+    "lessons": [
+      {
+        "slug": "shape",
+        "minutes": 12,
+        "en": {
+          "title": "Clean data first",
+          "body": "One header row, no merged cells, no blank rows, dates as real dates. A pivot table inherits every flaw in the source."
+        },
+        "ar": {
+          "title": "نضّف البيانات الأول",
+          "body": "سطر عناوين واحد، مفيش دمج خلايا، مفيش سطور فاضية، والتواريخ تواريخ حقيقية."
+        }
+      },
+      {
+        "slug": "build",
+        "minutes": 14,
+        "en": {
+          "title": "Build the first one",
+          "body": "Rows for what you group by, columns for what you compare, values for what you count or sum. Start with two fields, not five."
+        },
+        "ar": {
+          "title": "ابني الأول",
+          "body": "الصفوف للحاجة اللي بتجمع بيها، الأعمدة للمقارنة، القيم للعد أو الجمع. ابدأ بحقلين مش خمسة."
+        }
+      },
+      {
+        "slug": "read",
+        "minutes": 10,
+        "en": {
+          "title": "Read it like a manager",
+          "body": "Look for the biggest and smallest rows, the missing month, and anything that doubled."
+        },
+        "ar": {
+          "title": "اقراها كمدير",
+          "body": "بص على أكبر وأصغر صف، والشهر الناقص، وأي حاجة اتضاعفت."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "presentations",
+    "category": "design",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Slides people can read",
+      "desc": "One idea per slide, big type, no paragraphs.",
+      "long": "One idea per slide, big type, no paragraphs."
+    },
+    "ar": {
+      "title": "سلايدات تتقري",
+      "desc": "فكرة واحدة في السلايد، خط كبير، بدون فقرات.",
+      "long": "فكرة واحدة في السلايد، خط كبير، بدون فقرات."
+    },
+    "lessons": [
+      {
+        "slug": "one",
+        "minutes": 9,
+        "en": {
+          "title": "One idea per slide",
+          "body": "If a slide needs two titles it needs two slides. The slide supports what you say; it is not the script."
+        },
+        "ar": {
+          "title": "فكرة واحدة لكل سلايد",
+          "body": "لو السلايد محتاج عنوانين يبقى محتاج سلايدين. السلايد بيدعم اللي بتقوله، مش النص."
+        }
+      },
+      {
+        "slug": "type",
+        "minutes": 10,
+        "en": {
+          "title": "Type big enough",
+          "body": "Body text no smaller than 24pt, one font, high contrast. If you cannot read it on a phone, the room cannot read it either."
+        },
+        "ar": {
+          "title": "خط كبير كفاية",
+          "body": "نص السلايد مش أقل من ٢٤، خط واحد، تباين عالي."
+        }
+      },
+      {
+        "slug": "charts",
+        "minutes": 11,
+        "en": {
+          "title": "Charts without lies",
+          "body": "Start the axis at zero for bars, label units, and delete the gridlines nobody reads."
+        },
+        "ar": {
+          "title": "رسوم من غير تضليل",
+          "body": "ابدأ المحور من الصفر في الأعمدة، وسمّي الوحدات، وامسح الخطوط اللي محدش بيقراها."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "customer-service",
+    "category": "business",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Customer service that calms",
+      "desc": "Acknowledge, fix, follow up. In that order.",
+      "long": "Acknowledge, fix, follow up. In that order."
+    },
+    "ar": {
+      "title": "خدمة عملاء تهدّي",
+      "desc": "اعترف، صلّح، تابع. بالترتيب ده.",
+      "long": "اعترف، صلّح، تابع. بالترتيب ده."
+    },
+    "lessons": [
+      {
+        "slug": "ack",
+        "minutes": 12,
+        "en": {
+          "title": "Acknowledge before explaining",
+          "body": "I understand, that is not what you paid for, lands better than a policy paragraph."
+        },
+        "ar": {
+          "title": "اعترف قبل ما تشرح",
+          "body": "فاهم، ده مش اللي دفعته عشانه، توصل أحسن من فقرة سياسات."
+        }
+      },
+      {
+        "slug": "fix",
+        "minutes": 13,
+        "en": {
+          "title": "Offer one clear fix",
+          "body": "Give one option with a date. Two options make the customer do your job."
+        },
+        "ar": {
+          "title": "اعرض حل واحد واضح",
+          "body": "ادي اختيار واحد بميعاد. اختيارين بتخلي العميل يعمل شغلك."
+        }
+      },
+      {
+        "slug": "log",
+        "minutes": 9,
+        "en": {
+          "title": "Write it down",
+          "body": "Every complaint goes in one place with a date, the cause and what you did."
+        },
+        "ar": {
+          "title": "اكتبها",
+          "body": "كل شكوى تتكتب في مكان واحد بتاريخ وسبب واللي عملته."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "time-blocks",
+    "category": "business",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Time blocks that hold",
+      "desc": "Plan the day in three blocks, not twenty tasks.",
+      "long": "Plan the day in three blocks, not twenty tasks."
+    },
+    "ar": {
+      "title": "بلوكات وقت بتصمد",
+      "desc": "خطط يومك في تلات بلوكات مش عشرين مهمة.",
+      "long": "خطط يومك في تلات بلوكات مش عشرين مهمة."
+    },
+    "lessons": [
+      {
+        "slug": "three",
+        "minutes": 10,
+        "en": {
+          "title": "Three blocks",
+          "body": "Morning for the thing that needs your head, midday for people, end of day for admin. Protect the first block."
+        },
+        "ar": {
+          "title": "تلات بلوكات",
+          "body": "الصبح للحاجة اللي محتاجة دماغك، النص للناس، آخر اليوم للإدارة."
+        }
+      },
+      {
+        "slug": "buffer",
+        "minutes": 9,
+        "en": {
+          "title": "Leave a buffer",
+          "body": "Plan five hours of work in an eight hour day. The buffer is where the interruptions live."
+        },
+        "ar": {
+          "title": "سيب فراغ",
+          "body": "خطط خمس ساعات شغل في يوم تمانية. الفراغ ده مكان المقاطعات."
+        }
+      },
+      {
+        "slug": "review",
+        "minutes": 8,
+        "en": {
+          "title": "Ten minute review",
+          "body": "At the end of the day, write what moved and what did not. The next plan starts from that line."
+        },
+        "ar": {
+          "title": "عشر دقايق مراجعة",
+          "body": "آخر اليوم اكتب إيه اللي اتحرك وإيه اللي لأ."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "negotiation-basics",
+    "category": "business",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Negotiation without a fight",
+      "desc": "Interests, ranges and the walk-away number.",
+      "long": "Interests, ranges and the walk-away number."
+    },
+    "ar": {
+      "title": "تفاوض من غير خناق",
+      "desc": "المصالح والنطاقات ورقم الانسحاب.",
+      "long": "المصالح والنطاقات ورقم الانسحاب."
+    },
+    "lessons": [
+      {
+        "slug": "prepare",
+        "minutes": 14,
+        "en": {
+          "title": "Know your number",
+          "body": "Before the call, write your target, your acceptable range and the point where you walk away."
+        },
+        "ar": {
+          "title": "اعرف رقمك",
+          "body": "قبل المكالمة اكتب هدفك، النطاق المقبول، والنقطة اللي تنسحب عندها."
+        }
+      },
+      {
+        "slug": "interests",
+        "minutes": 13,
+        "en": {
+          "title": "Ask about interests",
+          "body": "Price is rarely the only thing. Delivery date, payment terms and scope move more often than the number."
+        },
+        "ar": {
+          "title": "اسأل عن المصالح",
+          "body": "السعر نادرًا ما يكون الحاجة الوحيدة. ميعاد التسليم وشروط الدفع بيتحركوا أكتر."
+        }
+      },
+      {
+        "slug": "close",
+        "minutes": 10,
+        "en": {
+          "title": "Close in writing",
+          "body": "Repeat what you agreed in one short message the same day."
+        },
+        "ar": {
+          "title": "اقفل كتابة",
+          "body": "كرر اللي اتفقتوا عليه في رسالة قصيرة نفس اليوم."
+        }
+      }
+    ]
+  }
+]
