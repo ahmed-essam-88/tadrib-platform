@@ -6,6 +6,7 @@ export default async function Home({ params, searchParams }) {
   const { locale } = await params; const sp = (await searchParams) || {};
   const d = t(locale); const q = String(sp.q || '').trim().toLowerCase(); const cat = String(sp.cat || '');
   const all = await getCourses();
+  const cats = [...new Set(all.map((c) => c.category))].map((id) => ({ id, name: catName(id, locale) }));
   const list = all.filter((c) => {
     if (cat && c.category !== cat) return false;
     if (!q) return true;
@@ -20,7 +21,7 @@ export default async function Home({ params, searchParams }) {
         <button className="btn primary" type="submit">{d.search.button}</button>
       </form>
       <div className="cats"><Link href={`/${locale}`} className={!cat ? 'on' : ''}>{d.filters.all}</Link>
-        {categories.map((c) => <Link key={c.id} href={`/${locale}?cat=${c.id}`} className={cat === c.id ? 'on' : ''}>{catName(c.id, locale)}</Link>)}
+        {cats.map((c) => <Link key={c.id} href={`/${locale}?cat=${c.id}`} className={cat === c.id ? 'on' : ''}>{c.name}</Link>)}
       </div>
     </div></section>
     <section className="wrap" style={{ paddingBottom: 70 }}>
