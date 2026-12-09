@@ -7,3 +7,8 @@ An Arabic/English learning platform built with Next.js (App Router): course cata
 - No payment gateway, no card data, no database. Data lives in `data/courses.json` and `data/enrolments.json`; in production they are read and written through the GitHub Contents API when `GH_TOKEN_STORE` is set.
 - Instructor sign-in: owner email (`ADMIN_EMAIL`) plus `ADMIN_PASSWORD`. Without `ADMIN_PASSWORD` the area stays closed.
 - Arabic UI uses El Messiri; `/ar` renders RTL.
+
+
+## Privacy
+
+The site never stores a visitor's name, phone, address, note or transfer reference. Orders and enrolments keep only a reference, item or course, quantity, amount, status and timestamp. Visitors send their details to the owner privately over WhatsApp.

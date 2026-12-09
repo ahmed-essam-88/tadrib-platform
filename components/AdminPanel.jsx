@@ -78,8 +78,8 @@ export default function AdminPanel({ d, locale }) {
           {enrolments.length === 0 ? <p className="muted">{d.admin.empty}</p> : null}
           {enrolments.map((e) => (
             <div key={e.id} className="card" style={{ padding: 16, marginBottom: 12 }}>
-              <p style={{ fontWeight: 600 }}>{e.name} · {e.phone}</p>
-              <p className="muted" style={{ fontSize: 13 }}>{e.courseTitle || e.courseSlug} · {e.reference || '—'} · {e.id}</p>
+              <p style={{ fontWeight: 600 }}>{e.courseTitle || e.courseSlug}</p>
+              <p className="muted" style={{ fontSize: 13 }}>{e.id}</p>
               <p className="muted" style={{ fontSize: 12.5 }}>{new Date(e.createdAt).toLocaleString(locale === 'ar' ? 'ar-EG' : 'en-GB')}</p>
               <p style={{ marginTop: 8 }}>
                 <span className="tag">{e.status === 'confirmed' ? d.admin.confirmed : d.admin.pending}</span>{' '}
