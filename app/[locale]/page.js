@@ -25,7 +25,7 @@ export default async function Home({ params, searchParams }) {
       </div>
     </div></section>
     <section className="wrap" style={{ paddingBottom: 70 }}>
-      <h2 style={{ marginBottom: 16 }}>{list.length} {d.filters.results}</h2>
+      <h2 style={{ marginBottom: 16 }}>{list.length} {list.length === 1 ? (d.filters.resultsOne || d.filters.results) : d.filters.results}</h2>
       <div className="grid">{list.map((c) => <CourseCard key={c.slug} course={c} locale={locale} />)}</div>
     </section>
   </>);
