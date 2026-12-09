@@ -72,3 +72,10 @@ html[dir="rtl"] .hero .kicker{letter-spacing:0}
 .pcard .shot{overflow:hidden}
 .pcard .shot img{width:100%;height:100%;object-fit:cover;display:block}
 .pdp .shot img{width:100%;height:100%;object-fit:contain;display:block}
+
+.curriculum{list-style:none;display:grid;gap:10px;padding:0;margin:0}
+.curriculum a{display:flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--panel);text-decoration:none;color:inherit}
+.curriculum .num{width:26px;height:26px;flex:0 0 26px;display:grid;place-items:center;border-radius:50%;background:var(--panel-2);color:var(--accent);font-size:13px;font-weight:600}
+.curriculum .ttl{flex:1;font-weight:600}
+.curriculum .mins{color:var(--muted);font-size:13px;white-space:nowrap}
+.tag{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--accent-2);white-space:nowrap}
